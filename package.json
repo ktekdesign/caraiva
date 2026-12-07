@@ -20,20 +20,20 @@
     "@supabase/supabase-js": "^2.45.2",
     "@taak/react-modern-calendar-datepicker": "^3.1.6-3",
     "@tremor/react": "^3.17.4",
-    "axios": "^1.7.5",
+    "axios": "^1.12.0",
     "date-fns": "^4.1.0",
     "fslightbox-react": "^1.7.6",
     "mercadopago": "^2.0.13",
-    "next": "^15.0.0-rc.0",
+    "next": "^15.5.28",
     "next-cloudinary": "^6.10.1",
-    "react": "^19.0.0-rc-7771d3a7-20240827",
+    "react": "^19.3.1",
     "react-awesome-reveal": "^4.2.14",
-    "react-dom": "^19.0.0-rc-7771d3a7-20240827",
+    "react-dom": "^19.3.1",
     "react-hook-form": "^7.53.0",
-    "swiper": "^11.1.10"
+    "swiper": "^12.1.2"
   },
   "devDependencies": {
-    "@next/eslint-plugin-next": "^15.0.1",
+    "@next/eslint-plugin-next": "^15.5.28",
     "@svgr/webpack": "^8.1.0",
     "@types/node": "22.8.1",
     "@types/react": "npm:types-react@rc",
@@ -43,7 +43,7 @@
     "autoprefixer": "10.4.20",
     "encoding": "^0.1.13",
     "eslint": "9.13.0",
-    "eslint-config-next": "^15.0.0-rc.0",
+    "eslint-config-next": "^15.5.28",
     "eslint-config-prettier": "^9.1.0",
     "postcss": "8.4.47",
     "supabase": "^1.204.3",
@@ -52,6 +52,7 @@
   },
   "overrides": {
     "@types/react": "npm:types-react@rc",
-    "@types/react-dom": "npm:types-react-dom@rc"
+    "@types/react-dom": "npm:types-react-dom@rc",
+    "glob": "^10.5.0"
   }
 }
